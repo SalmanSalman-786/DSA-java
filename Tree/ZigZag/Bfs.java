@@ -26,7 +26,7 @@ public class Bfs {
     }
     static List<List<Integer>> zigzag(Node root){
         List<List<Integer>> ans = new ArrayList<>();
-        Queue<Node> queue = new LinkedList<>();
+        Queue<Node> queue = new java.util.LinkedList<>();
         if(root == null){
             return ans;
         }
@@ -34,7 +34,7 @@ public class Bfs {
         boolean flag = true;
         while(!queue.isEmpty()){
             int size = queue.size();
-            LinkedList<Integer> level = new LinkedList<>();
+            LinkedList<Integer> level = new java.util.LinkedList<>();
             for(int i=0;i<size;i++){
                 Node node = queue.poll();
                 if(flag){

@@ -38,7 +38,7 @@ public class traversal1 {
             return ans;
         }
 
-        Queue<Node> queue = new LinkedList<>();
+        Queue<Node> queue = new java.util.LinkedList<>();
         queue.offer(root);
         while(!queue.isEmpty()){
             List<Integer>arr = new ArrayList<>();
